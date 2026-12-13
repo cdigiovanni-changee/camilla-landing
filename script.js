@@ -17,3 +17,14 @@ navLinks.querySelectorAll("a").forEach((link) => {
     menuToggle.setAttribute("aria-expanded", "false");
   });
 });
+
+const signupForm = document.querySelector("#signup-form");
+const formMessage = document.querySelector("#form-message");
+
+signupForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+
+  const email = new FormData(signupForm).get("email");
+  formMessage.textContent = `Grazie! Conferma di iscrizione inviata a ${email}.`;
+  signupForm.reset();
+});

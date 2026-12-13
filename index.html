@@ -33,6 +33,7 @@
         <div class="nav-links" id="nav-links">
           <a href="#servizi">Servizi</a>
           <a href="#processo">Processo</a>
+          <a href="#chi-siamo">Chi siamo</a>
           <a class="nav-cta" href="#contatti">Parliamone</a>
         </div>
       </nav>
@@ -107,14 +108,53 @@
         </div>
       </section>
 
+      <section class="story" id="chi-siamo">
+        <div class="container story-grid">
+          <div class="story-heading">
+            <p class="eyebrow">Chi siamo</p>
+            <h2>Le buone idee meritano una forma chiara.</h2>
+          </div>
+          <div class="story-copy">
+            <p class="story-lead">
+              Siamo uno studio indipendente che unisce strategia, sensibilita
+              grafica e progettazione digitale.
+            </p>
+            <p>
+              Collaboriamo con persone e aziende che hanno qualcosa da dire.
+              Il nostro lavoro parte dalle domande giuste, costruisce una
+              direzione condivisa e trasforma i contenuti complessi in
+              esperienze semplici da usare e riconoscere.
+            </p>
+          </div>
+        </div>
+      </section>
+
       <section class="contact" id="contatti">
         <div class="container contact-inner">
-          <p class="eyebrow">Hai un progetto in mente?</p>
-          <h2>Parliamone.</h2>
-          <a class="button button-light" href="mailto:ciao@studioverde.it">
-            ciao@studioverde.it
-            <span aria-hidden="true">→</span>
-          </a>
+          <div class="contact-copy">
+            <p class="eyebrow">Restiamo in contatto</p>
+            <h2>Un invito alla tua casella.</h2>
+            <p>Idee, novita e ispirazioni. Niente rumore.</p>
+          </div>
+
+          <form class="signup-form" id="signup-form">
+            <label for="email">Indirizzo email</label>
+            <div class="signup-row">
+              <input
+                id="email"
+                name="email"
+                type="email"
+                placeholder="nome@example.com"
+                autocomplete="email"
+                required
+              />
+              <button type="submit">
+                Iscriviti
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+            <p class="form-message" id="form-message" aria-live="polite"></p>
+          </form>
         </div>
       </section>
     </main>
